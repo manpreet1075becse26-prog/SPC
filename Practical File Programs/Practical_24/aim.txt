@@ -1,0 +1,1 @@
+Aim: Create a program to multiply two matrices using multi-dimensional arrays.

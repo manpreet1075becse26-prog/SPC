@@ -1,0 +1,1 @@
+Aim: Write the program to print the following 6 x 6 number pattern: rows from 1 2 3 4 5 6 up to 6 12 18 24 30 36.

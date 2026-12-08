@@ -1,0 +1,1 @@
+Aim: Given an array of integers, find all duplicates in the array.
